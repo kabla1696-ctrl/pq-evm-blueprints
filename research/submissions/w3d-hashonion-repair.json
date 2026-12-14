@@ -55,7 +55,7 @@
   "evidence": {
     "kind": "formal",
     "artifact_path": "research/artifacts/w3d-hashonion-repair.json",
-    "reproduce": "Foundry: extract the embedded Solidity files from the artifact, place PqSeedRatchetRepaired.sol and the two test files beside a copy of the pinned baseline contract, and run `forge test` (Foundry 1.10.1, solc 0.8.30, optimizer runs 200). Expect 6/6 tests pass, including the D1/D3 reproductions on the baseline and the fix verifications plus gas deltas on the repair. Lean: run `pnp check research/submissions/w3d-hashonion-repair.json --lean` for the isolated Policy v7 6-checker verification of HashOnionRepair.result."
+    "reproduce": "This PR adds exactly two files: this record and research/artifacts/w3d-hashonion-repair.json. The complete repaired contract source is embedded verbatim in the artifact's source field between the markers '/- BEGIN PqSeedRatchetRepaired.sol' and 'END PqSeedRatchetRepaired.sol -/' (no separate .sol file is added). Foundry: extract that section to src/Repaired.sol, extract the embedded Reproduce.t.sol and Repaired.t.sol sections to test/, place a copy of the pinned baseline contract at src/Baseline.sol, and run `forge test` (Foundry 1.10.1, solc 0.8.30, optimizer runs 200). Expect 6/6 tests pass, including the D1/D3 reproductions on the baseline and the fix verifications plus gas deltas on the repair. Lean: run `pnp check research/submissions/w3d-hashonion-repair.json --lean` for the isolated Policy v7 6-checker verification of HashOnionRepair.result."
   },
   "dependencies": [],
   "attribution": {
