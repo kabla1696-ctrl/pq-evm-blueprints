@@ -2,13 +2,14 @@
   "version": 2,
   "imports": [
     "Mathlib.Data.Nat.Pairing",
-    "Mathlib.Algebra.BigOperators.Group.Finset",
+    "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
     "Mathlib.Algebra.Order.Field.Basic",
     "Mathlib.Data.Nat.Choose.Basic",
     "Mathlib.Data.Rat.Cast.Order",
     "Mathlib.Tactic.FieldSimp",
     "Mathlib.Tactic.Linarith",
-    "Mathlib.Tactic.NormNum"
+    "Mathlib.Tactic.NormNum",
+    "Mathlib.Data.Nat.Choose.Sum"
   ],
   "dependencies": [],
   "theorem": "HashOnionRepair.result",
